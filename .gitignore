@@ -1,0 +1,30 @@
+# ---- Terraform ----
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# ---- Dev Containers / VS Code ----
+.vscode/
+.devcontainer/.cache/
+.history/
+*.code-workspace
+
+# ---- Local environment / tooling ----
+*.log
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Python (if using ansible/py tooling) ----
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
